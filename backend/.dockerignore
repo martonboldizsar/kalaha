@@ -1,0 +1,14 @@
+# Build artifacts and local files not needed in the image.
+*.exe
+*.test
+/server
+/bin/
+data/
+*.md
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+Dockerfile
+.dockerignore

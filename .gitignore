@@ -1,0 +1,28 @@
+# Go
+/backend/bin/
+/backend/tmp/
+*.test
+*.out
+coverage.*
+
+# Node / Bun / SvelteKit
+node_modules/
+/frontend/.svelte-kit/
+/frontend/build/
+/frontend/.output/
+bun.lockb.bak
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Data / model artifacts
+/data/
+*.model.json
